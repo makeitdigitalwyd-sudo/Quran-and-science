@@ -8,7 +8,7 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -44,6 +44,11 @@
     }
     .font-display {
       font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .font-arabic {
+      font-family: 'Amiri', 'Traditional Arabic', 'Scheherazade New', Georgia, serif;
+      line-height: 2.05;
+      letter-spacing: 0;
     }
     .glass {
       background: rgba(10, 18, 42, 0.72);
@@ -259,6 +264,8 @@
         accent: '#f59e0b',
         pages: 'Book pp. 17–23',
         source: 'Al-Bukhārī, Book of Oppression, hadīth nos. 2273 & 2274',
+        hadithAr: '«مَنْ ظَلَمَ قِيدَ شِبْرٍ مِنَ الأَرْضِ؛ طُوِّقَهُ مِنْ سَبْعِ أَرَضِينَ»',
+        grading: 'Ṣaḥīḥ · Agreed Upon',
         narrator: 'Abū Salamah / ‘Ā’ishah & Sālim',
         hadith: '“Whoever usurps even one span of the land of somebody, his neck will be encircled with it down the seven earths.”',
         verseRef: 'At-Talāq: 12 · Al-Mulk: 3–4',
@@ -281,6 +288,8 @@
         accent: '#a78bfa',
         pages: 'Book pp. 24–27',
         source: 'Muslim, Book of Sifāt, hadīth no. 4995',
+        hadithAr: '«يَطْوِي اللَّهُ عَزَّ وَجَلَّ السَّمَاوَاتِ يَوْمَ الْقِيَامَةِ ثُمَّ يَأْخُذُهُنَّ بِيَدِهِ الْيُمْنَى ثُمَّ يَقُولُ: أَنَا الْمَلِكُ، أَيْنَ الْجَبَّارُونَ؟ أَيْنَ الْمُتَكَبِّرُونَ؟ ثُمَّ يَطْوِي الأَرَضِينَ بِشِمَالِهِ ثُمَّ يَقُولُ: أَنَا الْمَلِكُ، أَيْنَ الْجَبَّارُونَ؟ أَيْنَ الْمُتَكَبِّرُونَ؟»',
+        grading: 'Ṣaḥīḥ · Muslim',
         narrator: '‘Abdullāh ibn ‘Umar',
         hadith: '“Allah, the Exalted and the Glorious, is going to fold the Heavens on the Day of Judgment... Then He is going to fold the earth...”',
         verseRef: 'Al-Anbiyā’: 104 · Az-Zumar: 67',
@@ -303,6 +312,8 @@
         accent: '#38bdf8',
         pages: 'Book pp. 28–30',
         source: 'Muslim, Book of Merits of the Companions, hadīth no. 4596',
+        hadithAr: '«النُّجُومُ أَمَنَةٌ لِلسَّمَاءِ فَإِذَا ذَهَبَتِ النُّجُومُ أَتَى السَّمَاءَ مَا تُوعَدُ، وَأَنَا أَمَنَةٌ لأَصْحَابِي فَإِذَا ذَهَبْتُ أَتَى أَصْحَابِي مَا يُوعَدُونَ، وَأَصْحَابِي أَمَنَةٌ لأُمَّتِي فَإِذَا ذَهَبَ أَصْحَابِي أَتَى أُمَّتِي مَا يُوعَدُونَ»',
+        grading: 'Ṣaḥīḥ · Muslim',
         narrator: 'Abū Burdah (from his father)',
         hadith: '“The stars constitute a source of security for the sky and when the stars disappear there comes to the sky what it has been destined...”',
         verseRef: 'Cosmic Structure',
@@ -325,6 +336,8 @@
         accent: '#fb923c',
         pages: 'Book pp. 31–35',
         source: 'Al-Bukhārī, Tafsir, no. 4269; Muslim, Ashrāt',
+        hadithAr: '«لَا تَقُومُ السَّاعَةُ حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا، فَإِذَا طَلَعَتْ فَرَآهَا النَّاسُ آمَنُوا أَجْمَعُونَ، فَذَلِكَ حِينَ ﴿لَا يَنْفَعُ نَفْسًا إِيمَانُهَا لَمْ تَكُنْ آمَنَتْ مِنْ قَبْلُ﴾»',
+        grading: 'Ṣaḥīḥ · Agreed Upon',
         narrator: 'Abū Hurayrah & Hudhayfah ibn Usayd',
         hadith: '“For sure, the Hour will not be established until the sun rises from the West; and when people see it then, whoever will be living on the surface of the earth will have faith...”',
         verseRef: 'Al-A‘rāf: 54 · Al-A‘rāf: 187',
@@ -347,6 +360,8 @@
         accent: '#fcd34d',
         pages: 'Book pp. 36–39',
         source: 'Al-Bukhārī, Book of al-Jum‘ah, hadīth nos. 983 & 986',
+        hadithAr: '«إِنَّ الشَّمْسَ وَالْقَمَرَ لَا يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ مِنَ النَّاسِ، وَلَكِنَّهُمَا آيَتَانِ مِنْ آيَاتِ اللَّهِ، فَإِذَا رَأَيْتُمُوهُمَا فَقُومُوا فَصَلُّوا»',
+        grading: 'Ṣaḥīḥ · Al-Bukhārī',
         narrator: 'Abū Mas‘ūd & ‘Ā’ishah',
         hadith: '“The sun and the moon do not eclipse because of someone’s death but they are two signs amongst the signs of Allah. Whenever you see these eclipses invoke Allah, pray, exclaim, ‘Allah is Most Great’ and give charity.”',
         verseRef: 'Sunnah Guidance',
@@ -369,6 +384,8 @@
         accent: '#cbd5e1',
         pages: 'Book pp. 40–43',
         source: 'Al-Bukhārī, Book of Virtues, hadīth nos. 3365 & 3579',
+        hadithAr: '«أَنَّ أَهْلَ مَكَّةَ سَأَلُوا رَسُولَ اللَّهِ ﷺ أَنْ يُرِيَهُمْ آيَةً، فَأَرَاهُمُ الْقَمَرَ شِقَّتَيْنِ حَتَّى رَأَوْا حِرَاءَ بَيْنَهُمَا»',
+        grading: 'Ṣaḥīḥ · Agreed Upon',
         narrator: 'Anas ibn Mālik (also Ibn ‘Umar, Ibn ‘Abbās)',
         hadith: '“The people of Makkah asked the Prophet ﷺ to show them a miracle, so he showed them the splitting of the moon, into two distinct parts, that they even saw the mountain of Ḥirā’ between them.”',
         verseRef: 'Al-Qamar: 1–5',
@@ -391,6 +408,8 @@
         accent: '#38bdf8',
         pages: 'Book pp. 44–49',
         source: 'Al-Bukhārī, Book of Adhān, hadīth no. 801',
+        hadithAr: '«أَصْبَحَ مِنْ عِبَادِي مُؤْمِنٌ بِي وَكَافِرٌ، فَأَمَّا مَنْ قَالَ: مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ فَذَلِكَ مُؤْمِنٌ بِي كَافِرٌ بِالْكَوْكَبِ، وَأَمَّا مَنْ قَالَ: مُطِرْنَا بِنَوْءِ كَذَا وَكَذَا فَذَلِكَ كَافِرٌ بِي مُؤْمِنٌ بِالْكَوْكَبِ»',
+        grading: 'Ṣaḥīḥ Qudsī · Agreed Upon',
         narrator: 'Zayd ibn Khālid al-Juhanī (at Ḥudaybiyah)',
         hadith: '“Whoever says that the rain is due to the Blessings and the Mercy of Allah has belief in Me and disbelief in the stars, and whoever says that it rains because of a particular star has no belief in Me but has belief in that star.”',
         verseRef: 'Al-Ḥijr: 22 · Al-Mu’minūn: 18',
@@ -413,6 +432,8 @@
         accent: '#22d3ee',
         pages: 'Book pp. 50–53',
         source: 'Al-Bayhaqī (3:363) & al-Ḥākim (2:403) — Mawqūf',
+        hadithAr: '«مَا مِنْ عَامٍ بِأَقَلَّ مَطَرًا مِنْ عَامٍ، وَلَكِنَّ اللَّهَ تَعَالَى يُصَرِّفُهُ حَيْثُ يَشَاءُ»',
+        grading: 'Mawqūf (Companion statement)',
         narrator: 'Ibn Mas‘ūd & Ibn ‘Abbās',
         hadith: '“Rainfall in one year is no less (in amount) than that falling in another year, it is only that Allah distributes the rain (throughout the earth).”',
         verseRef: 'Hydrologic Balance',
@@ -435,6 +456,8 @@
         accent: '#f97316',
         pages: 'Book pp. 54–57',
         source: 'Ad-Daylamī, as-Suyūṭī, Ibn Kathīr, al-Qurtubī (weak isnād noted)',
+        hadithAr: '«إِنَّ اللَّهَ أَنْزَلَ أَرْبَعَ بَرَكَاتٍ مِنَ السَّمَاءِ إِلَى الأَرْضِ: الْحَدِيدَ، وَالنَّارَ، وَالْمَاءَ، وَالْمِلْحَ»',
+        grading: 'Weak Isnād (noted in book)',
         narrator: 'Multiple classical compilations',
         hadith: '“Allah has sent down from the heavens to the earth four blessed things: Iron, fire, water and salt.”',
         verseRef: 'Al-Ḥadīd: 25',
@@ -457,6 +480,8 @@
         accent: '#10b981',
         pages: 'Book pp. 58–61',
         source: 'At-Tirmidhī, Book of Tafsir, hadīth no. 3291',
+        hadithAr: '«لَمَّا خَلَقَ اللَّهُ الأَرْضَ جَعَلَتْ تَمِيدُ، فَخَلَقَ الْجِبَالَ، فَقَالَ بِهَا عَلَيْهَا فَاسْتَقَرَّتْ، فَعَجِبَتِ الْمَلائِكَةُ مِنْ شِدَّةِ الْجِبَالِ، قَالُوا: يَا رَبِّ هَلْ مِنْ خَلْقِكَ شَيْءٌ أَشَدُّ مِنَ الْجِبَالِ؟ قَالَ: نَعَمِ الْحَدِيدُ... قَالَ: نَعَمِ النَّارُ... قَالَ: نَعَمِ الْمَاءُ... قَالَ: نَعَمِ الرِّيحُ... قَالَ: نَعَمْ، ابْنُ آدَمَ تَصَدَّقَ بِصَدَقَةٍ بِيَمِينِهِ يُخْفِيهَا مِنْ شِمَالِهِ»',
+        grading: 'Gharīb / Weak · At-Tirmidhī',
         narrator: 'Anas ibn Mālik',
         hadith: '“When Allah created the earth, it started to shake. So He created the mountains, fixing them into it, therefore it stabilized...”',
         verseRef: 'An-Nāzi‘āt: 32–33',
@@ -479,6 +504,8 @@
         accent: '#ef4444',
         pages: 'Book pp. 62–65',
         source: 'Abū Dāwūd, Sunan, Book of Jihād, hadīth no. 2489',
+        hadithAr: '«لَا يَرْكَبُ الْبَحْرَ إِلَّا حَاجٌّ، أَوْ مُعْتَمِرٌ، أَوْ غَازٍ فِي سَبِيلِ اللَّهِ؛ فَإِنَّ تَحْتَ الْبَحْرِ نَارًا، وَتَحْتَ النَّارِ بَحْرًا»',
+        grading: 'Weak · Abū Dāwūd',
         narrator: '‘Abdullāh ibn ‘Amr ibn al-‘Āṣ',
         hadith: '“No one should sail on the sea except the one who is going to perform Ḥajj or ‘Umrah, or the one who is going to fight in Allah’s path for under the sea there is a fire, and under the fire there is a sea.”',
         verseRef: 'At-Ṭūr: 1–8',
@@ -501,6 +528,8 @@
         accent: '#eab308',
         pages: 'Book pp. 66–68',
         source: 'Muslim, Book of Ashrāt (Signs of the Last Hour), hadīth no. 5254',
+        hadithAr: '«كُلُّ ابْنِ آدَمَ يَأْكُلُهُ التُّرَابُ إِلَّا عَجْبَ الذَّنَبِ؛ مِنْهُ خُلِقَ وَفِيهِ يُرَكَّبُ»',
+        grading: 'Ṣaḥīḥ · Muslim',
         narrator: 'Abū Hurayrah',
         hadith: '“The earth would consume every part of the son of Adam (after his death) except for one bone; the coccyx (the bone at the base of the vertebral column) from which he is created and from which his body will be reconstituted on the Day of Resurrection.”',
         verseRef: '‘Ajbu adh-Dhanab',
@@ -523,6 +552,8 @@
         accent: '#ec4899',
         pages: 'Book pp. 69–72',
         source: 'Imām Aḥmad, Musnad, hadīth nos. 4206 & 11450',
+        hadithAr: '«مِمَّ يُخْلَقُ الإِنْسَانُ؟ قَالَ: يَا يَهُودِيُّ مِنْ كُلٍّ يُخْلَقُ مِنْ نُطْفَةِ الرَّجُلِ وَمِنْ نُطْفَةِ الْمَرْأَةِ...» • «مَا مِنْ كُلِّ الْمَاءِ يَكُونُ الْوَلَدُ، وَإِذَا أَرَادَ اللَّهُ خَلْقَ شَيْءٍ لَمْ يَمْنَعْهُ شَيْءٌ»',
+        grading: 'Ṣaḥīḥ · Musnad Aḥmad / Muslim',
         narrator: '‘Abdullāh ibn ‘Umar & Abū Sa‘īd al-Khudrī',
         hadith: '“O Jewish man! A man is created from the union of both the sperm of man and the ovum of woman...” · “The child is not created from all the seminal discharge...”',
         verseRef: 'Al-Mu’minūn: 12–14 · Al-Insān: 2',
@@ -550,6 +581,7 @@
       activeChart: null,
       audioCtx: null,
       ambientGain: null,
+      hadithLang: 'both',
     };
 
     try {
@@ -920,12 +952,25 @@
             <!-- Right: Hadith, Verse, Metrics & Book Insight -->
             <div class="lg:col-span-5 space-y-4">
               <div class="glass rounded-2xl p-5 space-y-3 border-l-4" style="border-left-color:${station.accent}">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="text-[11px] uppercase tracking-wider font-semibold text-amber-300">Prophetic Narration</span>
-                  <span class="text-[11px] text-slate-400">${station.narrator}</span>
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="text-[11px] uppercase tracking-wider font-semibold text-amber-300">Prophetic Narration</span>
+                    ${station.grading ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-medium bg-emerald-500/15 text-emerald-200 border border-emerald-400/25">${station.grading}</span>` : ''}
+                  </div>
+                  <div class="flex items-center gap-1 bg-white/5 rounded-lg p-0.5 border border-white/10" id="hadith-lang-toggle">
+                    <button data-lang="both" class="lang-btn px-2 py-0.5 rounded text-[10px] font-medium transition ${state.hadithLang==='both'?'bg-amber-400 text-slate-950':'text-slate-300 hover:text-white'}">Both</button>
+                    <button data-lang="ar" class="lang-btn px-2 py-0.5 rounded text-[10px] font-medium transition ${state.hadithLang==='ar'?'bg-amber-400 text-slate-950':'text-slate-300 hover:text-white'}">عربي</button>
+                    <button data-lang="en" class="lang-btn px-2 py-0.5 rounded text-[10px] font-medium transition ${state.hadithLang==='en'?'bg-amber-400 text-slate-950':'text-slate-300 hover:text-white'}">EN</button>
+                  </div>
                 </div>
-                <p class="font-display text-xl sm:text-2xl italic text-amber-50 leading-snug">${station.hadith}</p>
-                <div class="text-[11px] text-slate-400 pt-1 border-t border-white/10">Source: ${station.source}</div>
+                <div id="hadith-ar-block" class="${state.hadithLang==='en'?'hidden':''} rounded-xl bg-amber-400/[0.06] border border-amber-400/20 px-4 py-3">
+                  <p dir="rtl" lang="ar" class="font-arabic text-xl sm:text-2xl text-amber-100 text-right">${station.hadithAr || ''}</p>
+                </div>
+                <p id="hadith-en-block" class="${state.hadithLang==='ar'?'hidden':''} font-display text-lg sm:text-xl italic text-slate-100 leading-snug">${station.hadith}</p>
+                <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400 pt-2 border-t border-white/10">
+                  <span>Narrator: <strong class="text-slate-200 font-medium">${station.narrator}</strong></span>
+                  <span>${station.source}</span>
+                </div>
               </div>
 
               <div class="glass rounded-2xl p-4 space-y-2">
@@ -953,6 +998,20 @@
           </div>
         </section>
       `;
+
+      // Wire Hadith Arabic/English toggle
+      stage.querySelectorAll('#hadith-lang-toggle .lang-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.hadithLang = btn.dataset.lang;
+          const arEl = document.getElementById('hadith-ar-block');
+          const enEl = document.getElementById('hadith-en-block');
+          if (arEl) arEl.classList.toggle('hidden', state.hadithLang === 'en');
+          if (enEl) enEl.classList.toggle('hidden', state.hadithLang === 'ar');
+          stage.querySelectorAll('#hadith-lang-toggle .lang-btn').forEach(b => {
+            b.className = `lang-btn px-2 py-0.5 rounded text-[10px] font-medium transition ${b.dataset.lang===state.hadithLang?'bg-amber-400 text-slate-950':'text-slate-300 hover:text-white'}`;
+          });
+        });
+      });
 
       // Launch station-specific animation & interactive controls
       const canvas = document.getElementById('sim-canvas');
